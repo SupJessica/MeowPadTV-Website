@@ -1,155 +1,134 @@
-
 <?xml version='1.0' encoding='utf-8'?>
 <videos>
-<files>
-  <file>01752ae454834a6d35f41c8e338f0ad8.mp4</file>
-  <file>137137b9d0ce9f33d154960f666c3931.mp4</file>
-  <file>2d7890a7a37746f01af8cb6fcd8b6a67.mp4</file>
-  <file>364471140c6cc6320f5f681c55ae8574.mp4</file>
-  <file>416d1d5b114ca26bba1ac0727405174d.mp4</file>
-  <file>48446306867f0f4c22a3e0054ec9fb2c.mp4</file>
-  <file>49983367f4b4b478313a5334ae814319.mp4</file>
-  <file>58347fa23576c24cfb1011a513313353.mp4</file>
-  <file>5868db74d7723bf7de8654d9a87d0422.mp4</file>
-  <file>679df33083428952c020f0e260cd6fef.mp4</file>
-  <file>7aed5d9ac7a603543f94682542bf5e87.mp4</file>
-  <file>82c6b5fe524545ac8e034ebbde00de09.mp4</file>
-  <file>8418b20d3cb74eaf84cadb3102c6a1a8.mp4</file>
-  <file>a343104237e057f1ef9b49c2815bc597.mp4</file>
-  <file>b1cc7b4d484e73c53307f8d740ff06e7.mp4</file>
-  <file>b5022836b01f8ad0a75d91188a092254.mp4</file>
-  <file>b9d8185a9947d857623bfbbd1148812c.mp4</file>
-  <file>ba00c397b16aac83332f2a42e6f6b0c5.mp4</file>
-  <file>bae27d48f19c27227eb57ef3a5b784c5.mp4</file>
-  <file>c41a8e0de00e30cbd7fc7870c729a964.mp4</file>
-  <file>d077c4a68d1630d0224d0c2db59dfc35.mp4</file>
-  <file>d0f974889598156286ab65551969a634.mp4</file>
-  <file>e41af48624f841cf0885c3e5d817949b.mp4</file>
-  <file>e56e9b640982fa70f50f3f59bac2d3b1.mp4</file>
-  <file>e6ce2798a0c41589e78511ba6e748009.mp4</file>
-  <file>e7ef22858b24fadd35ab42cf31819080.mp4</file>
-  <file>e807810a8e2642a5b1cbabd11ac5b487.mp4</file>
-  <file>e95e3e636292c7cd5f8c8b18d30d6bca.mp4</file>
-  <file>ea91b62de90015edc220ef8138dfa7c6.mp4</file>
-  <file>f655499e3b3f7a118056d8ba2e717839.mp4</file>
-  <file>fc614de143350cfc6329115d277c92f6.mp4</file>
-</files>
-
-<vimeo>
-    <video>
-        <url>https://vimeo.com/1255699200</url>
+  <files>
+    <file orientation="landscape">Bird Eating Berries.mp4</file>
+    <file orientation="landscape">Bird Eating Fruit.mp4</file>
+    <file orientation="landscape">Bird Eating Nuts.mp4</file>
+    <file orientation="landscape">Bird Eating Seeds.mp4</file>
+    <file orientation="landscape">Bird Eating.mp4</file>
+    <file orientation="landscape">Bird on Feeder.mp4</file>
+    <file orientation="portrait">Butterfly in a Storm.mp4</file>
+    <file orientation="landscape">Butterfly on Flowers.mp4</file>
+    <file orientation="portrait">Butterfly on a Flower.mp4</file>
+    <file orientation="landscape">Butterfly on a Leaf.mp4</file>
+    <file orientation="portrait">Butterfly on a Tree.mp4</file>
+    <file orientation="landscape">Cat Playing with Lizard.mp4</file>
+    <file orientation="portrait">Cat Playing.mp4</file>
+    <file orientation="portrait">Cat Rolling Around.mp4</file>
+    <file orientation="landscape">Cats Playing.mp4</file>
+    <file orientation="landscape">Cheetah Cub Resting.mp4</file>
+    <file orientation="landscape">Cheetah Cub.mp4</file>
+    <file orientation="portrait">Foraging Squirrel.mp4</file>
+    <file orientation="landscape">Isopod on a Branch.mp4</file>
+    <file orientation="landscape">Kittens and Mom.mp4</file>
+    <file orientation="portrait">Ladybug on a Leaf.mp4</file>
+    <file orientation="portrait">Lion Cub and Mom.mp4</file>
+    <file orientation="portrait">Lioness Stretching.mp4</file>
+    <file orientation="landscape">Lioness and Lion.mp4</file>
+    <file orientation="portrait">Praying Mantis.mp4</file>
+    <file orientation="portrait">Squirrel Eating on Feeder.mp4</file>
+    <file orientation="portrait">Squirrel Eating.mp4</file>
+    <file orientation="portrait">Squirrel Foraging.mp4</file>
+    <file orientation="portrait">Squirrel on a Branch.mp4</file>
+    <file orientation="portrait">Squirrels Playing.mp4</file>
+    <file orientation="landscape">Tiger Relaxing.mp4</file>
+  </files>
+  <vimeo>
+    <video orientation="portrait" title="Black &amp; White Cat Playing">
+      <url>https://vimeo.com/1255699200</url>
     </video>
-    <video>
-        <url>https://vimeo.com/1255695888</url>
+    <video orientation="portrait" title="Cat Playing">
+      <url>https://vimeo.com/1255695888</url>
     </video>
-    <video>
-        <url>https://vimeo.com/1255695658</url>
+    <video orientation="landscape" title="Monarchs Flying &amp; Sipping">
+      <url>https://vimeo.com/1255695658</url>
     </video>
-    <video>
-        <url>https://vimeo.com/1255695615</url>
+    <video orientation="landscape" title="Insect on a Leaf">
+      <url>https://vimeo.com/1255695615</url>
     </video>
-    <video>
-        <url>https://vimeo.com/1255695516</url>
+    <video orientation="landscape" title="Crescent Butterfly">
+      <url>https://vimeo.com/1255695516</url>
     </video>
-    <video>
-        <url>https://vimeo.com/1255695335</url>
+    <video orientation="landscape" title="Cat Playing with a Lizard">
+      <url>https://vimeo.com/1255695335</url>
     </video>
-    <video>
-        <url>https://vimeo.com/1255694627</url>
+    <video orientation="landscape" title="Black &amp; Tuxedo Kittens">
+      <url>https://vimeo.com/1255694627</url>
     </video>
-    <video>
-        <url>https://vimeo.com/1255694626</url>
+    <video orientation="landscape" title="Small Red Cat &amp; Black Cat">
+      <url>https://vimeo.com/1255694626</url>
     </video>
-    <video>
-        <url>https://vimeo.com/1255694625</url>
+    <video orientation="portrait" title="Butterfly in a Storm">
+      <url>https://vimeo.com/1255694625</url>
     </video>
-    <video>
-        <url>https://vimeo.com/1255694624</url>
+    <video orientation="portrait" title="Orange Oakleaf Butterfly">
+      <url>https://vimeo.com/1255694624</url>
     </video>
-    <video>
-        <url>https://vimeo.com/1255192996</url>
+    <video orientation="portrait" title="Butterfly Resting on a Flower">
+      <url>https://vimeo.com/1255192996</url>
     </video>
-    <video>
-        <url>https://vimeo.com/1255192952</url>
+    <video orientation="landscape" title="Cheetah Cub">
+      <url>https://vimeo.com/1255192952</url>
     </video>
-    <video>
-        <url>https://vimeo.com/1255192951</url>
+    <video orientation="landscape" title="Cheetah Cub">
+      <url>https://vimeo.com/1255192951</url>
     </video>
-    <video>
-        <url>https://vimeo.com/1254814389</url>
-        <orientation>portrait</orientation>
+    <video orientation="portrait" title="Squirrel on a Feeder">
+      <url>https://vimeo.com/1254814389</url>
     </video>
-    <video>
-        <url>https://vimeo.com/1254814246</url>
-        <orientation>portrait</orientation>
+    <video orientation="portrait" title="Squirrel Eating from Feeder">
+      <url>https://vimeo.com/1254814246</url>
     </video>
-    <video>
-        <url>https://vimeo.com/1254814094</url>
-        <orientation>portrait</orientation>
+    <video orientation="portrait" title="Squirrel Foraging">
+      <url>https://vimeo.com/1254814094</url>
     </video>
-    <video>
-        <url>https://vimeo.com/1254813878</url>
-        <orientation>landscape</orientation>
+    <video orientation="landscape" title="Tiger Relaxing">
+      <url>https://vimeo.com/1254813878</url>
     </video>
-    <video>
-        <url>https://vimeo.com/1254812678</url>
-        <orientation>landscape</orientation>
+    <video orientation="landscape" title="Bird Eating Berries">
+      <url>https://vimeo.com/1254812678</url>
     </video>
-    <video>
-        <url>https://vimeo.com/1254811960</url>
-        <orientation>portrait</orientation>
+    <video orientation="portrait" title="Lioness Stretching">
+      <url>https://vimeo.com/1254811960</url>
     </video>
-    <video>
-        <url>https://vimeo.com/1254811400</url>
-        <orientation>portrait</orientation>
+    <video orientation="portrait" title="Lioness &amp; Cub">
+      <url>https://vimeo.com/1254811400</url>
     </video>
-    <video>
-        <url>https://vimeo.com/1254811200</url>
-        <orientation>landscape</orientation>
+    <video orientation="landscape" title="Birds Eating Nuts &amp; Seeds">
+      <url>https://vimeo.com/1254811200</url>
     </video>
-    <video>
-        <url>https://vimeo.com/1254810896</url>
-        <orientation>portrait</orientation>
+    <video orientation="portrait" title="Two Squirrels">
+      <url>https://vimeo.com/1254810896</url>
     </video>
-    <video>
-        <url>https://vimeo.com/1254810825</url>
-        <orientation>portrait</orientation>
+    <video orientation="portrait" title="Squirrel Foraging">
+      <url>https://vimeo.com/1254810825</url>
     </video>
-    <video>
-        <url>https://vimeo.com/1254810220</url>
-        <orientation>landscape</orientation>
+    <video orientation="landscape" title="Bird Feeder">
+      <url>https://vimeo.com/1254810220</url>
     </video>
-    <video>
-        <url>https://vimeo.com/1254809960</url>
-        <orientation>portrait</orientation>
+    <video orientation="portrait" title="Ladybug on a Leaf">
+      <url>https://vimeo.com/1254809960</url>
     </video>
-    <video>
-        <url>https://vimeo.com/1254809282</url>
-        <orientation>portrait</orientation>
+    <video orientation="portrait" title="Squirrel Eating on Branch">
+      <url>https://vimeo.com/1254809282</url>
     </video>
-    <video>
-        <url>https://vimeo.com/1254807802</url>
-        <orientation>portrait</orientation>
+    <video orientation="portrait" title="Praying Mantis on a Leaf">
+      <url>https://vimeo.com/1254807802</url>
     </video>
-    <video>
-        <url>https://vimeo.com/1254806981</url>
-        <orientation>landscape</orientation>
+    <video orientation="landscape" title="Isopod on a Branch">
+      <url>https://vimeo.com/1254806981</url>
     </video>
-    <video>
-        <url>https://vimeo.com/1254806118</url>
-        <orientation>landscape</orientation>
+    <video orientation="landscape" title="Bird Eating">
+      <url>https://vimeo.com/1254806118</url>
     </video>
-    <video>
-        <url>https://vimeo.com/1254806117</url>
-        <orientation>landscape</orientation>
+    <video orientation="landscape" title="Lion &amp; Lioness">
+      <url>https://vimeo.com/1254806117</url>
     </video>
-    <video>
-        <url>https://vimeo.com/1254806116</url>
-        <orientation>landscape</orientation>
+    <video orientation="landscape" title="Bird Feeding on Fruit">
+      <url>https://vimeo.com/1254806116</url>
     </video>
-    <video>
-        <url>https://vimeo.com/1254806115</url>
-        <orientation>landscape</orientation>
+    <video orientation="landscape" title="Bird Eating Seeds">
+      <url>https://vimeo.com/1254806115</url>
     </video>
-</vimeo>
+  </vimeo>
 </videos>
