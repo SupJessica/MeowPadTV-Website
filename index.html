@@ -148,6 +148,14 @@
       transform: translateY(-1px);
     }
 
+    .nav-cta.disabled {
+      background: rgba(30, 41, 59, 0.65);
+      border-color: rgba(148, 163, 184, 0.3);
+      color: #94a3b8;
+      cursor: not-allowed;
+      pointer-events: none;
+    }
+
     /* Hero */
     .hero {
       display: grid;
@@ -226,6 +234,22 @@
       transform: translateY(-2px);
       box-shadow: 0 18px 40px rgba(56, 189, 248, 0.48);
       filter: brightness(1.05);
+    }
+
+    .play-button.disabled {
+      background: linear-gradient(135deg, #334155 0%, #475569 100%);
+      color: #cbd5e1;
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      box-shadow: none;
+      cursor: not-allowed;
+      opacity: 0.78;
+      user-select: none;
+    }
+
+    .play-button.disabled:hover {
+      transform: none;
+      box-shadow: none;
+      filter: none;
     }
 
     .play-button-text {
@@ -656,14 +680,9 @@
             <div class="brand-sub">by Hartsoft.us</div>
           </div>
         </a>
-        <a
-          class="nav-cta"
-          href="https://play.google.com/store/apps/details?id=com.aistudio.purrpad.mwxkqt"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Open in Google Play &#8599;
-        </a>
+        <span class="nav-cta disabled" aria-disabled="true">
+          Coming Soon on Google Play
+        </span>
       </nav>
     </header>
 
@@ -672,7 +691,7 @@
         <div>
           <div class="hero-badge">
             <img src="assets/logo.jpg" alt="" />
-            <span>Cat-Safe Android TV &amp; Toy Launcher</span>
+            <span>Cat-Safe Android TV &amp; Toy Launcher &bull; Coming Soon</span>
           </div>
 
           <h1>Keep Your Cat Entertained with <span class="accent">MeowPadTV</span></h1>
@@ -682,20 +701,15 @@
           </p>
 
           <div class="hero-actions">
-            <a
-              class="play-button"
-              href="https://play.google.com/store/apps/details?id=com.aistudio.purrpad.mwxkqt"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
+            <span class="play-button disabled" aria-disabled="true">
               <svg width="26" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                 <path d="M3.6 1.8c-.4.4-.6 1-.6 1.8v16.8c0 .8.2 1.4.6 1.8l.1.1 9.4-9.4v-.2L3.7 1.7l-.1.1zm12.6 13.7l-3.1-3.1v-.2l3.1-3.1.1.1 3.7 2.1c1.1.6 1.1 1.6 0 2.2l-3.7 2.1-.1-.1zM16.3 15.6L13.1 12.4 3.7 21.8c.3.4.9.4 1.6 0l11-6.2zM16.3 8.4l-11-6.2c-.7-.4-1.3-.4-1.6 0l9.4 9.4 3.2-3.2z"/>
               </svg>
               <span class="play-button-text">
-                <span class="play-button-small">Get it on</span>
+                <span class="play-button-small">Coming Soon on</span>
                 <span class="play-button-big">Google Play</span>
               </span>
-            </a>
+            </span>
 
             <a class="secondary-link" href="#screenshots">
               View Screenshots &#8595;
@@ -792,22 +806,17 @@
 
       <section class="cta-banner">
         <img class="cta-logo" src="assets/logo.jpg" alt="MeowPadTV logo" />
-        <h2>Ready for Playtime?</h2>
-        <p>Download MeowPadTV by Hartsoft.us on Google Play for Android phones and tablets.</p>
-        <a
-          class="play-button"
-          href="https://play.google.com/store/apps/details?id=com.aistudio.purrpad.mwxkqt"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
+        <h2>Coming Soon to Google Play</h2>
+        <p>MeowPadTV by Hartsoft.us is coming soon to Google Play for Android phones and tablets.</p>
+        <span class="play-button disabled" aria-disabled="true">
           <svg width="26" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path d="M3.6 1.8c-.4.4-.6 1-.6 1.8v16.8c0 .8.2 1.4.6 1.8l.1.1 9.4-9.4v-.2L3.7 1.7l-.1.1zm12.6 13.7l-3.1-3.1v-.2l3.1-3.1.1.1 3.7 2.1c1.1.6 1.1 1.6 0 2.2l-3.7 2.1-.1-.1zM16.3 15.6L13.1 12.4 3.7 21.8c.3.4.9.4 1.6 0l11-6.2zM16.3 8.4l-11-6.2c-.7-.4-1.3-.4-1.6 0l9.4 9.4 3.2-3.2z"/>
           </svg>
           <span class="play-button-text">
-            <span class="play-button-small">Get it on</span>
+            <span class="play-button-small">Coming Soon on</span>
             <span class="play-button-big">Google Play</span>
           </span>
-        </a>
+        </span>
       </section>
     </main>
 
@@ -817,9 +826,7 @@
         <a href="https://hartsoft.us" target="_blank" rel="noopener noreferrer">Hartsoft.us</a>
       </div>
       <div>
-        <a href="https://play.google.com/store/apps/details?id=com.aistudio.purrpad.mwxkqt" target="_blank" rel="noopener noreferrer">
-          Google Play Listing
-        </a>
+        <span style="color:#94a3b8;font-weight:600;">Coming Soon on Google Play</span>
       </div>
     </footer>
   </div>
