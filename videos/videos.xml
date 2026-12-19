@@ -1,4 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
+<videos>
 <files>
   <file>01752ae454834a6d35f41c8e338f0ad8.mp4</file>
   <file>137137b9d0ce9f33d154960f666c3931.mp4</file>
@@ -67,3 +68,4 @@
     <video>https://vimeo.com/1254806116</video>
     <video>https://vimeo.com/1254806115</video>
 </vimeo>
+</videos>
