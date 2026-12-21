@@ -659,6 +659,64 @@
         margin: 0 auto;
       }
     }
+
+    .contact-card {
+      max-width: 720px;
+      margin: 0 auto;
+      background: rgba(15, 23, 42, 0.72);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-radius: 24px;
+      padding: 18px;
+      box-shadow: 0 24px 60px rgba(2, 6, 23, 0.45);
+    }
+
+    .contact-frame-wrap {
+      background: #ffffff;
+      border-radius: 16px;
+      overflow: hidden;
+      width: 100%;
+    }
+
+    .contact-frame {
+      display: block;
+      width: 100%;
+      height: 1360px;
+      border: 0;
+      margin: 0;
+    }
+
+    .contact-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 14px;
+      padding: 0 4px;
+      font-size: 0.9rem;
+      color: #94a3b8;
+    }
+
+    .contact-meta a {
+      color: #7dd3fc;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .contact-meta a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 640px) {
+      .contact-card {
+        padding: 12px;
+        border-radius: 18px;
+      }
+
+      .contact-frame {
+        height: 1460px;
+      }
+    }
   </style>
 </head>
 <body>
@@ -818,6 +876,29 @@
           </span>
         </span>
       </section>
+      <section id="contact" class="section">
+        <div class="section-header">
+          <h2>MeowPad TV Support</h2>
+          <p>Questions, bug reports, or feedback from your cat? The form below is pre-set to MeowPad TV Support.</p>
+        </div>
+        <div class="contact-card">
+          <div class="contact-frame-wrap">
+            <iframe
+              class="contact-frame"
+              src="https://docs.google.com/forms/d/e/1FAIpQLScGntMZb6ftGiJJIV8kpzEeSUDb99Wlk1gZOm-FQmpwKsME2w/viewform?embedded=true&amp;usp=pp_url&amp;entry.1186383977=MeowPad+TV+Support"
+              title="MeowPad TV Support Form"
+              loading="lazy"
+            >Loading&#8230;</iframe>
+          </div>
+          <div class="contact-meta">
+            <span>Trouble viewing the form? <a href="https://docs.google.com/forms/d/e/1FAIpQLScGntMZb6ftGiJJIV8kpzEeSUDb99Wlk1gZOm-FQmpwKsME2w/viewform?usp=pp_url&amp;entry.1186383977=MeowPad+TV+Support" target="_blank" rel="noopener noreferrer">Open in a new tab &#8599;</a></span>
+            <button type="button" class="support-email-btn" style="display:inline-flex;align-items:center;gap:7px;padding:8px 15px;border-radius:999px;border:1px solid rgba(56,189,248,0.45);background:rgba(56,189,248,0.14);color:#7dd3fc;font-family:inherit;font-size:0.86rem;font-weight:700;cursor:pointer;">
+              <span aria-hidden="true">&#9993;&#65039;</span>
+              <span>Email support</span>
+            </button>
+          </div>
+        </div>
+      </section>
     </main>
 
     <footer>
@@ -826,10 +907,9 @@
         <a href="https://hartsoft.us" target="_blank" rel="noopener noreferrer">Hartsoft.us</a>
       </div>
       <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
-        <button type="button" class="support-email-btn" style="display:inline-flex;align-items:center;gap:7px;padding:8px 15px;border-radius:999px;border:1px solid rgba(56,189,248,0.45);background:rgba(56,189,248,0.14);color:#7dd3fc;font-family:inherit;font-size:0.86rem;font-weight:700;cursor:pointer;">
-          <span aria-hidden="true">&#9993;&#65039;</span>
-          <span>Click here to email support</span>
-        </button>
+        <a href="#contact" style="display:inline-flex;align-items:center;gap:7px;padding:8px 15px;border-radius:999px;border:1px solid rgba(56,189,248,0.45);background:rgba(56,189,248,0.14);color:#7dd3fc;font-family:inherit;font-size:0.86rem;font-weight:700;text-decoration:none;">
+          <span>Support Form</span>
+        </a>
         <span style="color:#94a3b8;font-weight:600;">Coming Soon on Google Play</span>
       </div>
     </footer>
