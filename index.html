@@ -289,6 +289,25 @@
       background: rgba(34, 51, 90, 0.9);
     }
 
+    .beta-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 20px;
+      border-radius: 18px;
+      border: 1px solid rgba(251, 191, 36, 0.55);
+      background: rgba(251, 191, 36, 0.14);
+      color: #fde68a;
+      text-decoration: none;
+      font-weight: 750;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .beta-link:hover {
+      background: rgba(251, 191, 36, 0.24);
+      transform: translateY(-1px);
+    }
+
     .hero-meta {
       display: flex;
       flex-wrap: wrap;
@@ -527,6 +546,14 @@
       color: var(--text-muted);
       max-width: 520px;
       margin: 0 auto 24px;
+    }
+
+    .cta-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 14px;
     }
 
     /* Footer */
@@ -802,9 +829,9 @@
             <div class="brand-sub">by Hartsoft.us</div>
           </div>
         </a>
-        <span class="nav-cta disabled" aria-disabled="true">
-          Coming Soon on Google Play
-        </span>
+        <a class="nav-cta" href="beta.html?app=MeowPad+TV">
+          Join Beta &#8594;
+        </a>
       </nav>
     </header>
 
@@ -832,6 +859,10 @@
                 <span class="play-button-big">Google Play</span>
               </span>
             </span>
+
+            <a class="beta-link" href="beta.html?app=MeowPad+TV">
+              Join Beta Testing &#8594;
+            </a>
 
             <a class="secondary-link" href="#screenshots">
               View Screenshots &#8595;
@@ -929,16 +960,21 @@
       <section class="cta-banner">
         <img class="cta-logo" src="assets/logo.jpg" alt="MeowPadTV logo" />
         <h2>Coming Soon to Google Play</h2>
-        <p>MeowPadTV by Hartsoft.us is coming soon to Google Play for Android phones and tablets.</p>
-        <span class="play-button disabled" aria-disabled="true">
-          <svg width="26" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M3.6 1.8c-.4.4-.6 1-.6 1.8v16.8c0 .8.2 1.4.6 1.8l.1.1 9.4-9.4v-.2L3.7 1.7l-.1.1zm12.6 13.7l-3.1-3.1v-.2l3.1-3.1.1.1 3.7 2.1c1.1.6 1.1 1.6 0 2.2l-3.7 2.1-.1-.1zM16.3 15.6L13.1 12.4 3.7 21.8c.3.4.9.4 1.6 0l11-6.2zM16.3 8.4l-11-6.2c-.7-.4-1.3-.4-1.6 0l9.4 9.4 3.2-3.2z"/>
-          </svg>
-          <span class="play-button-text">
-            <span class="play-button-small">Coming Soon on</span>
-            <span class="play-button-big">Google Play</span>
+        <p>MeowPadTV by Hartsoft.us is coming soon to Google Play for Android phones and tablets. Want to test it early with your cat?</p>
+        <div class="cta-actions">
+          <a class="beta-link" href="beta.html?app=MeowPad+TV">
+            Apply for Beta Testing &#8594;
+          </a>
+          <span class="play-button disabled" aria-disabled="true">
+            <svg width="26" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M3.6 1.8c-.4.4-.6 1-.6 1.8v16.8c0 .8.2 1.4.6 1.8l.1.1 9.4-9.4v-.2L3.7 1.7l-.1.1zm12.6 13.7l-3.1-3.1v-.2l3.1-3.1.1.1 3.7 2.1c1.1.6 1.1 1.6 0 2.2l-3.7 2.1-.1-.1zM16.3 15.6L13.1 12.4 3.7 21.8c.3.4.9.4 1.6 0l11-6.2zM16.3 8.4l-11-6.2c-.7-.4-1.3-.4-1.6 0l9.4 9.4 3.2-3.2z"/>
+            </svg>
+            <span class="play-button-text">
+              <span class="play-button-small">Coming Soon on</span>
+              <span class="play-button-big">Google Play</span>
+            </span>
           </span>
-        </span>
+        </div>
       </section>
     </main>
 
@@ -948,6 +984,7 @@
         <a href="https://hartsoft.us" target="_blank" rel="noopener noreferrer">Hartsoft.us</a>
       </div>
       <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+        <a href="beta.html?app=MeowPad+TV">Join Beta</a>
         <button type="button" data-open-contact="true" style="display:inline-flex;align-items:center;gap:7px;padding:8px 15px;border-radius:999px;border:1px solid rgba(56,189,248,0.45);background:rgba(56,189,248,0.14);color:#7dd3fc;font-family:inherit;font-size:0.86rem;font-weight:700;cursor:pointer;">
           <span>Contact Support</span>
         </button>
